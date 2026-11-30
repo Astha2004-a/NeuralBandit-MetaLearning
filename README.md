@@ -1,5 +1,4 @@
-
-Regime Inference for Non-Stationary Neural Contextual Bandits
+# Regime Inference for Non-Stationary Neural Contextual Bandits
 **Reproduction and extension of "A Neural Networks Committee for the Contextual Bandit Problem" (NeuralBandit; Allesiardo, Féraud, Bouneffouf, 2014)**
 
 COMS W4726 Deep Learning for Data Science, Columbia University 
