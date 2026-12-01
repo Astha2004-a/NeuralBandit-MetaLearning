@@ -107,3 +107,5 @@ Versions recorded from the final run: Python 3, numpy 2.4.6, pandas 2.2.3, scipy
 ## 7. Reference
 
 R. Allesiardo, R. Féraud, D. Bouneffouf. *A Neural Networks Committee for the Contextual Bandit Problem.* ICONIP 2014.
+
+Happy Coding!
